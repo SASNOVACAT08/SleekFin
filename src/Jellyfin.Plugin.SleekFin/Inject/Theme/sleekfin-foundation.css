@@ -20,13 +20,18 @@ html.sleekfin-main-ui .cardPadder .cardImageIcon {
     color: var(--jf-palette-background-paper) !important;
 }
 
+/* Zero specificity so a control's own transition list still wins. */
+:where(html.sleekfin-main-ui.layout-tv) :where(button, a, input, select, textarea, .focusable):where(:not(.card)) {
+    transition: box-shadow 200ms ease;
+}
+
+/* Older TV browsers draw square outlines around rounded controls. The shadow list keeps the glass shadow's inset/outer order so it interpolates instead of snapping. */
 html.sleekfin-main-ui.layout-tv :is(button, a, input, select, textarea, .focusable):not(.card):focus {
-    outline: 3px solid var(--sleekfin-accent) !important;
-    outline-offset: -3px;
+    box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.92), 0 8px 20px -8px rgba(0, 0, 0, 0.6), inset 0 0 0 4px rgba(0, 0, 0, 0.28) !important;
+    outline: none !important;
 }
 
 /* Jellyfin focuses an invisible input inside its visible checkbox. */
 html.sleekfin-main-ui.layout-tv .emby-checkbox:focus + span + .checkboxOutline {
-    outline: 3px solid var(--sleekfin-accent);
-    outline-offset: 3px;
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.92);
 }
