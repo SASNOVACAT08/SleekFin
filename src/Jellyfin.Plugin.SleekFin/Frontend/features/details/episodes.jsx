@@ -85,7 +85,7 @@ export function EpisodeCard({ client, episode, expanded, moreLabel, playlistCont
     <article {...(playlist ? {} : action)} class={`sleekfin-details-episode card card-withuserdata${expanded ? ' sleekfin-details-episode-expanded' : ''}`}>
       <div class="cardBox cardScalable">
         <button data-action={playbackAction} type="button" class="sleekfin-details-episode-action cardImageContainer itemAction">
-          {imageUrl && <img src={imageUrl} draggable={playlist ? false : undefined} />}
+          {imageUrl && <img src={imageUrl} draggable={playlist ? false : undefined} loading="lazy" />}
           {!expanded && <span class="sleekfin-details-episode-shade" />}
           <span class="innerCardFooter">
             {progress > 0 && progress < 100 && <span class="itemProgressBar"><span class="itemProgressBarForeground" style={{ width: `${progress}%` }} /></span>}

@@ -113,7 +113,9 @@ export function createHero(page, { preview = false } = {}) {
     }
     const isPerson = mediaItem.Type === 'Person';
     const usesArtworkFallback = ARTWORK_FALLBACK_TYPES.includes(mediaItem.Type);
-    const imageOptions = { maxWidth: Math.max(960, window.innerWidth), quality: 90 };
+    // TV panels are viewed from a distance, so a 1920px backdrop is indistinguishable and decodes much faster.
+    const tv = document.documentElement.classList.contains('layout-tv');
+    const imageOptions = { maxWidth: tv ? 1920 : Math.max(960, window.innerWidth), quality: tv ? 80 : 90 };
 
     let backdropUrl = isPerson ? '' : item.imageUrl(mediaItem, 'Backdrop', { ...imageOptions, inherit: true });
     if (usesArtworkFallback && !backdropUrl) {

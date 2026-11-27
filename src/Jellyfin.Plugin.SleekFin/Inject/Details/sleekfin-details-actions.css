@@ -263,6 +263,12 @@ html.layout-tv .mainDetailButtons.sleekfin-details-actions {
     flex-wrap: nowrap;
 }
 
+/* TV GPUs re-blur the backdrop and any playing trailer behind every button on each frame. */
+html.layout-tv .mainDetailButtons.sleekfin-details-actions .sleekfin-details-action-control {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+}
+
 html.layout-tv .mainDetailButtons.sleekfin-details-actions .sleekfin-details-action-overflow {
     max-height: 60vh;
     overflow-y: auto;

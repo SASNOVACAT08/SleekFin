@@ -89,6 +89,12 @@ export function createActions(container, page, initialSettings) {
     observer.observe(page, { childList: true, subtree: true, attributes: true, attributeFilter: ['class', 'hidden', 'title', 'disabled', 'data-isfavorite', 'data-played', 'data-sleekfin-can-download', 'data-sleekfin-playlist-empty'] });
   }
 
+  // Card artwork in the rows below toggles classes while it lazy-loads; only attribute changes on the page,
+  // the action row, or Jellyfin Enhanced controls can change the actions.
+  function onMutations(mutations) {
+    if (mutations.some(({ type, target }) => type === 'childList' || target === page || container.contains(target) || target.matches(`${ENHANCED_BUTTONS}, ${ENHANCED_LINKS}`) || target.closest('.itemExternalLinks'))) queue();
+  }
+
   function queue() {
     if (!destroyed && !frame) frame = requestAnimationFrame(() => { frame = 0; reconcile(); });
   }
@@ -356,7 +362,7 @@ export function createActions(container, page, initialSettings) {
     event.stopPropagation();
     closeOverflow(true);
   }
-  const observer = new MutationObserver(queue);
+  const observer = new MutationObserver(onMutations);
   const resizeObserver = typeof ResizeObserver === 'function' ? new ResizeObserver(queue) : null;
   resizeObserver?.observe(container);
   container.addEventListener('click', onClick, true);

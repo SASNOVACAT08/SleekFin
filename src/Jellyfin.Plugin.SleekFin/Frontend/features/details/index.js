@@ -450,7 +450,8 @@ function concealUntilAlone(except) {
   const release = () => {
     if (shownDetailPages(except).length) return;
     stopHiddenWatch();
-    if (state.mount?.page === except) {
+    // The entrance fade animates the whole page, which TV GPUs render as a visible stutter.
+    if (state.mount?.page === except && !document.documentElement.classList.contains('layout-tv')) {
       except.classList.add('sleekfin-details-entering');
       const finish = (event) => {
         if (event.target !== except || event.animationName !== 'sleekfin-details-enter') return;
