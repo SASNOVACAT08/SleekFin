@@ -125,7 +125,7 @@ html.sleekfin-details-mounted #itemDetailPage[data-sleekfin-details].sleekfin-de
 }
 
 html.layout-tv .sleekfin-details-season-card:focus-within .cardScalable {
-    border-color: var(--sleekfin-accent) !important;
+    border-color: var(--sleekfin-border-hover) !important;
 }
 
 html.sleekfin-details-mounted #itemDetailPage[data-sleekfin-details] :is(.detailVerticalSection, .collectionItems) .cardScalable {

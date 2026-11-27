@@ -6,7 +6,7 @@ html.sleekfin-main-ui .card[data-type] :is(button.cardOverlayButton, button.je-h
     border: var(--sleekfin-glass-border) !important;
     box-sizing: border-box;
     box-shadow: var(--sleekfin-glass-shadow);
-    transition: background 200ms ease, border-color 200ms ease, box-shadow 200ms ease;
+    transition: background 200ms ease, border-color 200ms ease, box-shadow 200ms ease, transform 200ms ease;
 }
 
 .sliderContainer:has(.osdVolumeSlider, .osdPositionSlider) .mdl-slider-background-lower:not(.mdl-slider-background-lower-clear) {

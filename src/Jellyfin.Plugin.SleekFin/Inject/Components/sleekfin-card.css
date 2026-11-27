@@ -31,6 +31,10 @@ html.sleekfin-main-ui .card[data-type]:focus .visualCardBox {
     border-color: var(--sleekfin-accent) !important;
 }
 
+html.sleekfin-main-ui.layout-tv .card[data-type]:focus .visualCardBox {
+    border-color: var(--sleekfin-border-hover) !important;
+}
+
 html.sleekfin-main-ui .card[data-type] .visualCardBox .cardScalable {
     border: 0;
     border-radius: 0;

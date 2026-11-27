@@ -41,6 +41,24 @@ html.sleekfin-main-ui #videoOsdPage .sliderContainer:is(:hover, :focus-within) .
     margin-top: -3px;
 }
 
+html.sleekfin-main-ui.layout-tv #videoOsdPage .sliderContainer:focus-within .mdl-slider-background-flex {
+    height: 8px;
+    margin-top: -4px;
+}
+
+html.sleekfin-main-ui.layout-tv #videoOsdPage input[type="range"].mdl-slider:focus {
+    outline: none !important;
+}
+
+html.sleekfin-main-ui.layout-tv #videoOsdPage input[type="range"].mdl-slider::-webkit-slider-thumb {
+    transition: transform 200ms ease, box-shadow 200ms ease;
+}
+
+html.sleekfin-main-ui.layout-tv #videoOsdPage input[type="range"].mdl-slider:focus::-webkit-slider-thumb {
+    box-shadow: 0 0 0 6px rgba(255, 255, 255, 0.2);
+    transform: scale(1.4);
+}
+
 html.sleekfin-main-ui #videoOsdPage .sliderContainer .mdl-slider-background-upper {
     background: rgba(255, 255, 255, 0.34);
 }
