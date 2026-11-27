@@ -1,0 +1,89 @@
+html.sleekfin-main-ui #videoOsdPage .videoOsdBottom {
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.55) 38%, rgba(0, 0, 0, 0.18) 72%, rgba(0, 0, 0, 0) 100%);
+    font-family: var(--sleekfin-font-family);
+    padding-top: 10em;
+}
+
+html.sleekfin-main-ui #videoOsdPage .osdControls {
+    padding: 0 var(--sleekfin-page-gutter, 24px);
+}
+
+html.sleekfin-main-ui #videoOsdPage .osdSecondaryMediaInfo {
+    color: rgba(241, 242, 244, 0.72);
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Jellyfin sets inline margins on the time labels, so only size and colour are overridden here. */
+html.sleekfin-main-ui #videoOsdPage :is(.osdPositionText, .osdDurationText) {
+    color: rgba(241, 242, 244, 0.78);
+    font-size: 14px;
+    font-variant-numeric: tabular-nums;
+    font-weight: 500;
+    margin-bottom: 0;
+    min-width: 4.5em;
+}
+
+html.sleekfin-main-ui #videoOsdPage .osdDurationText {
+    justify-content: flex-end;
+}
+
+html.sleekfin-main-ui #videoOsdPage .sliderContainer .mdl-slider-background-flex {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 999px;
+    height: 4px;
+    margin-top: -2px;
+    transition: height 150ms ease, margin-top 150ms ease;
+}
+
+html.sleekfin-main-ui #videoOsdPage .sliderContainer:is(:hover, :focus-within) .mdl-slider-background-flex {
+    height: 6px;
+    margin-top: -3px;
+}
+
+html.sleekfin-main-ui #videoOsdPage .sliderContainer .mdl-slider-background-upper {
+    background: rgba(255, 255, 255, 0.34);
+}
+
+html.sleekfin-main-ui #videoOsdPage .sliderBubble {
+    background: rgba(22, 22, 24, 0.92);
+    border: var(--sleekfin-glass-border);
+    border-radius: 8px;
+    box-shadow: var(--sleekfin-glass-shadow);
+    font-variant-numeric: tabular-nums;
+    overflow: hidden;
+}
+
+html.sleekfin-main-ui #videoOsdPage .videoOsdBottom .buttons {
+    padding-top: 8px;
+}
+
+html.sleekfin-main-ui #videoOsdPage .videoOsdBottom .paper-icon-button-light {
+    color: rgba(241, 242, 244, 0.9);
+    transition: background 150ms ease, color 150ms ease, transform 150ms ease;
+}
+
+html.sleekfin-main-ui #videoOsdPage .videoOsdBottom .btnPause {
+    background: var(--sleekfin-text);
+    color: #05070a;
+    margin: 0 0.6em;
+}
+
+@media (hover: hover) {
+    html.sleekfin-main-ui #videoOsdPage .videoOsdBottom .paper-icon-button-light:hover:not(:disabled) {
+        background: rgba(255, 255, 255, 0.12);
+        color: #fff;
+    }
+
+    html.sleekfin-main-ui #videoOsdPage .videoOsdBottom .btnPause:hover {
+        background: #fff;
+        color: #05070a;
+        transform: scale(1.06);
+    }
+}
+
+html.sleekfin-main-ui #videoOsdPage .endsAtText {
+    color: rgba(241, 242, 244, 0.64);
+    font-size: 14px;
+    font-weight: 500;
+}
