@@ -10,6 +10,15 @@
     "repositoryUrl": "https://github.com/SASNOVACAT08/SleekFin",
     "versions": [
       {
+        "version": "1.8.6.6",
+        "changelog": "Loaded the original backdrop on TV detail pages to skip Jellyfin's first-time image resize and reuse the home hero's cached image",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/SASNOVACAT08/SleekFin/releases/download/1.8.6.6/Jellyfin.Plugin.SleekFin_12.0.0.zip",
+        "checksum": "D901465ADF63DB02B7814FC97C0BD875",
+        "timestamp": "2026-11-27T14:01:03.0000000Z",
+        "dependencies": []
+      },
+      {
         "version": "1.8.6.5",
         "changelog": "Restyled the video player control bar, smoothed TV detail pages, and replaced the red TV focus outline with a soft white ring",
         "targetAbi": "12.0.0.0",
