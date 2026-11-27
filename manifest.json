@@ -10,6 +10,15 @@
     "repositoryUrl": "https://github.com/SASNOVACAT08/SleekFin",
     "versions": [
       {
+        "version": "1.8.6.5",
+        "changelog": "Restyled the video player control bar, smoothed TV detail pages, and replaced the red TV focus outline with a soft white ring",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/SASNOVACAT08/SleekFin/releases/download/1.8.6.5/Jellyfin.Plugin.SleekFin_12.0.0.zip",
+        "checksum": "90595E6C77243F2DD1D9A6157486B4E0",
+        "timestamp": "2026-11-27T13:23:00.0000000Z",
+        "dependencies": []
+      },
+      {
         "version": "1.8.6.4",
         "changelog": "Focused the primary action on TV detail pages and removed TV glass blur for smoother navigation",
         "targetAbi": "12.0.0.0",

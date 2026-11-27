@@ -1,14 +1,14 @@
 {
   "category": "General",
-  "changelog": "Focused the primary action on TV detail pages and removed TV glass blur for smoother navigation",
+  "changelog": "Restyled the video player control bar, smoothed TV detail pages, and replaced the red TV focus outline with a soft white ring",
   "description": "The ultimate Jellyfin Web revamp, with new elements, styles, plus compatible with the most popular plugins.",
   "guid": "da36c4ef-1d10-4169-8a68-26b194d5301a",
   "name": "SleekFin",
   "overview": "The ultimate Jellyfin Web revamp, with new elements, styles, plus compatible with the most popular plugins.",
   "owner": "SASNOVACAT08",
   "targetAbi": "12.0.0.0",
-  "timestamp": "2026-11-27T12:48:36.0000000Z",
-  "version": "1.8.6.4",
+  "timestamp": "2026-11-27T13:23:00.0000000Z",
+  "version": "1.8.6.5",
   "status": "Active",
   "autoUpdate": true,
   "assemblies": [
