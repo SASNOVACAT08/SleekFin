@@ -10,6 +10,15 @@
     "repositoryUrl": "https://github.com/SASNOVACAT08/SleekFin",
     "versions": [
       {
+        "version": "1.8.6.4",
+        "changelog": "Focused the primary action on TV detail pages and removed TV glass blur for smoother navigation",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/SASNOVACAT08/SleekFin/releases/download/1.8.6.4/Jellyfin.Plugin.SleekFin_12.0.0.zip",
+        "checksum": "83E983CE1D53D32931B1C59BD725961C",
+        "timestamp": "2026-11-27T12:48:36.0000000Z",
+        "dependencies": []
+      },
+      {
         "version": "1.8.6.3",
         "changelog": "Styled episode previews menu and plugin action sheets",
         "targetAbi": "12.0.0.0",
