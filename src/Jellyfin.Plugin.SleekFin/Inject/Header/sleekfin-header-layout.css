@@ -539,3 +539,10 @@ html.sleekfin-header-mounted[data-sleekfin-header-layout="compact"] [data-sleekf
     margin: 0 !important;
     width: 24px !important;
 }
+
+/* TV GPUs re-blur the page scrolling behind the fixed header on every frame, and its opaque fill hides the blur anyway. */
+html.layout-tv.sleekfin-header-theme [data-sleekfin-header-row]::after,
+html.layout-tv.sleekfin-header-theme [data-sleekfin-header-glass] {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+}

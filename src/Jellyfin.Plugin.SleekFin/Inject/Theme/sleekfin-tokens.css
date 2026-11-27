@@ -100,6 +100,11 @@ html.sleekfin-main-ui:root {
     --jf-palette-starIcon-mainChannel: 220 38 38;
 }
 
+/* TV GPUs re-blur every frame behind focused cards and dialogs, and the 82% opaque fill hides the blur anyway. */
+html.sleekfin-main-ui.layout-tv:root {
+    --sleekfin-glass-filter: none;
+}
+
 @media (min-width: 768px) {
     html.sleekfin-main-ui:root {
         --sleekfin-page-gutter: 48px;

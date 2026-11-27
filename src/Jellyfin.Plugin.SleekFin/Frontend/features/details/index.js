@@ -80,6 +80,14 @@ function restoreCardFocus() {
   if (pending.page.contains(target) && dom.isVisible(target) && !target.disabled && target.getAttribute('tabindex') !== '-1') target.focus();
 }
 
+// Mounting moves Jellyfin's action row into the hero, which drops the focus its autofocus gave the Play
+// button, so a fresh TV navigation would otherwise start wherever spatial navigation lands next.
+function focusPrimaryAction() {
+  const actions = state.mount?.hero.actions;
+  if (!actions || !document.documentElement.classList.contains('layout-tv') || actions.contains(document.activeElement)) return;
+  Array.from(actions.querySelectorAll('button:not(:disabled):not([tabindex="-1"]), a[href]:not([tabindex="-1"])')).find(dom.isVisible)?.focus();
+}
+
 function activePage() {
   if (!state.activePage) return null;
   if (dom.isConnected(state.activePage)) return state.activePage;
@@ -451,8 +459,10 @@ function concealUntilAlone(except) {
       };
       except.addEventListener('animationend', finish);
     }
+    const restoring = Boolean(state.pendingCardFocus);
     conceal(false);
     restoreCardFocus();
+    if (!restoring) focusPrimaryAction();
   };
   observeDetailPages(release);
 }
