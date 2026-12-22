@@ -6,7 +6,7 @@
     cursor: pointer;
     display: inline-flex;
     font-family: var(--sleekfin-font-family);
-    font-weight: 500;
+    font-weight: 600;
     height: 40px !important;
     justify-content: center;
     letter-spacing: -0.025em;
@@ -28,11 +28,12 @@
 }
 
 .sleekfin-button-primary {
-    background: var(--sleekfin-text) !important;
+    background: var(--sleekfin-stub) !important;
     border: 0 !important;
     color: #05070a !important;
     gap: 8px;
     font-size: 16px;
+    font-weight: 800;
     line-height: 24px;
 }
 

@@ -4,7 +4,7 @@ namespace Jellyfin.Plugin.SleekFin.Configuration;
 
 public sealed class PluginConfiguration : BasePluginConfiguration
 {
-    public const string DefaultAccentColor = "#dc2626";
+    public const string DefaultAccentColor = "#ffe299";
     public const string DefaultDropdownStyle = "SleekFin";
     public const string DefaultCardShape = "Squircle";
     public const string DefaultPlayButtonShape = "Circle";

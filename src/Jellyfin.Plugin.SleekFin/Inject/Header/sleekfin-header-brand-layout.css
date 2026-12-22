@@ -127,6 +127,10 @@ html.sleekfin-header-mounted[data-sleekfin-header-brand-display="servername"] .s
         max-width: calc(38vw - 56px);
     }
 
+    html.sleekfin-header-mounted[data-sleekfin-header-layout="compact"][data-sleekfin-header-brand-position="left"] [data-sleekfin-header-menu-offset="true"] {
+        max-width: calc(100vw - 2 * var(--sleekfin-page-gutter) - 56px);
+    }
+
     html.sleekfin-header-mounted [data-sleekfin-header-brand] span,
     html.sleekfin-header-mounted .sleekfin-header-fallback-brand span {
         font-size: 13px;

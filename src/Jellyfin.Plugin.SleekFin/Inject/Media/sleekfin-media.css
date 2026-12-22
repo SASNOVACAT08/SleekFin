@@ -45,20 +45,12 @@ html.sleekfin-media-mounted header.MuiAppBar-root > .MuiToolbar-root + .MuiToolb
     text-transform: none;
 }
 
-html.sleekfin-media-mounted header.MuiAppBar-root > .MuiToolbar-root + .MuiToolbar-root > button:first-child::before,
-html.sleekfin-media-mounted :is(#indexPage, #searchPage, [data-seerrfin-modern-panel]) .sectionTitle.sectionTitle-cards::before {
-    align-self: stretch;
-    background: var(--sleekfin-accent);
-    border-radius: 999px;
-    content: "";
-    flex: 0 0 3px;
-    margin-top: 2px;
-    min-height: 1.15em;
-}
-
 html.sleekfin-media-mounted header.MuiAppBar-root > .MuiToolbar-root + .MuiToolbar-root > button:first-child .MuiTypography-root,
 html.sleekfin-media-mounted :is(#indexPage, #searchPage, [data-seerrfin-modern-panel]) .sectionTitle.sectionTitle-cards {
-    font: 600 24px/32px var(--sleekfin-font-family);
+    color: var(--sleekfin-accent);
+    font: italic 900 30px/38px var(--sleekfin-font-family);
+    letter-spacing: -0.055em;
+    text-transform: uppercase;
 }
 
 html.sleekfin-media-mounted header.MuiAppBar-root > .MuiToolbar-root + .MuiToolbar-root > button:first-child .MuiButton-endIcon {
@@ -132,14 +124,14 @@ html.sleekfin-media-mounted :is(#moviesPage, #tvshowsPage, #tvRecommendedPage) .
 
 html.sleekfin-media-mounted :is(#indexPage, #searchPage, [data-seerrfin-modern-panel]) .sectionTitleContainer-cards {
     box-sizing: border-box;
-    margin: 0 0 20px;
+    margin: 0 0 14px;
     max-width: none !important;
     padding-top: 28px;
     width: 100%;
 }
 
 html.sleekfin-media-mounted :is(#indexPage, #searchPage, [data-seerrfin-modern-panel]) :not(.sectionTitleContainer-cards):not(.sectionTitleTextButton) > .sectionTitle-cards {
-    margin: 0 0 20px;
+    margin: 0 0 14px;
     padding-block: 28px 0;
 }
 
@@ -149,21 +141,13 @@ html.sleekfin-media-mounted :is(#indexPage, #searchPage, [data-seerrfin-modern-p
 
 html.sleekfin-media-mounted :is(#indexPage, #searchPage, [data-seerrfin-modern-panel]) .sectionTitle.sectionTitle-cards {
     box-sizing: border-box;
-    color: var(--sleekfin-text);
+    padding-inline-end: 0.12em;
     display: block;
     max-width: 100%;
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
     width: max-content;
-}
-
-html.sleekfin-media-mounted :is(#indexPage, #searchPage, [data-seerrfin-modern-panel]) .sectionTitle.sectionTitle-cards::before {
-    display: inline-block;
-    height: 30px;
-    margin-inline-end: 10px;
-    vertical-align: top;
-    width: 3px;
 }
 
 html.sleekfin-media-mounted :is(#indexPage, #searchPage, [data-seerrfin-modern-panel]) .seerrfin-view-more {
@@ -179,14 +163,13 @@ html.sleekfin-media-mounted :is(#indexPage, #searchPage, [data-seerrfin-modern-p
 }
 
 html.sleekfin-media-mounted :is(#indexPage, #searchPage, [data-seerrfin-modern-panel]) .sectionTitleTextButton > .material-icons {
-    color: var(--sleekfin-muted);
+    color: var(--sleekfin-accent);
     flex-shrink: 0;
     font-size: 20px;
     transition: color 180ms ease, transform 180ms ease;
 }
 
 html.sleekfin-media-mounted :is(#indexPage, #searchPage, [data-seerrfin-modern-panel]) .sectionTitleTextButton:hover > .material-icons {
-    color: var(--sleekfin-accent);
     transform: translateX(2px);
 }
 
@@ -368,10 +351,6 @@ html.sleekfin-media-mounted :is(#indexPage, #moviesPage, #tvshowsPage, #tvRecomm
 
 
 @media (max-width: 599px) {
-    html.sleekfin-media-mounted :is(#indexPage, #searchPage, [data-seerrfin-modern-panel]) .sectionTitle.sectionTitle-cards::before {
-        height: 26px;
-    }
-
     html.sleekfin-media-mounted :is(#indexPage, #moviesPage, #tvshowsPage, #tvRecommendedPage, #searchPage, [data-seerrfin-modern-panel]) .cardBox {
         margin-inline-end: 10px !important;
     }

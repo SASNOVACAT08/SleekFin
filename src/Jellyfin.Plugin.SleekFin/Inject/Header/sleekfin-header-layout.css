@@ -80,7 +80,7 @@ html.sleekfin-header-mounted body.layout-tv .sleekfin-header-fallback-brand {
 }
 
 html.sleekfin-header-mounted [data-sleekfin-header]::before {
-    background: linear-gradient(180deg, rgba(0, 0, 0, 0.92) 0%, rgba(0, 0, 0, 0.48) 43%, transparent 100%);
+    background: linear-gradient(180deg, #081c1a 0%, #081c1af5 55%, transparent 100%);
     content: "";
     height: calc(var(--sleekfin-header-height) + 16px);
     inset: 0 0 auto;
@@ -439,7 +439,7 @@ html.sleekfin-header-mounted [data-sleekfin-legacy-cluster] .headerRight[data-sl
     display: none;
 }
 
-html.layout-tv.sleekfin-header-mounted [data-sleekfin-legacy-top] {
+html.sleekfin-header-mounted [data-sleekfin-legacy-top] {
     flex: 0 0 auto !important;
 }
 

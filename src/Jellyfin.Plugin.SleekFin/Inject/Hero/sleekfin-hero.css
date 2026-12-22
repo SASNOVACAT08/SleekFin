@@ -38,9 +38,9 @@ html:is(.sleekfin-hero-boot-loading, .sleekfin-hero-loading) #indexPage #homeTab
     box-sizing: border-box;
     color: #fff;
     font-family: var(--sleekfin-font-family);
-    height: var(--sleekfin-hero-mobile-height, 70vh);
     margin-top: 0;
-    min-height: min(420px, var(--sleekfin-hero-mobile-height, 70vh));
+    min-height: var(--sleekfin-hero-mobile-height, 70vh);
+    padding: 16px min(4vw, var(--sleekfin-page-gutter)) 0;
     overflow: hidden;
     position: relative;
     touch-action: auto;
@@ -71,7 +71,7 @@ html:is(.sleekfin-hero-boot-loading, .sleekfin-hero-loading) #indexPage #homeTab
         linear-gradient(115deg, var(--sleekfin-surface, #101113) 15%, var(--sleekfin-surface-raised, #1a1c20) 42%, var(--sleekfin-surface, #101113) 70%);
 }
 
-.sleekfin-hero::after {
+.sleekfin-hero[data-state="loading"]::after {
     animation: sleekfin-skeleton-shimmer 1.6s linear infinite;
     background: linear-gradient(105deg, transparent 35%, var(--sleekfin-skeleton-shimmer, rgba(226, 229, 234, 0.1)) 50%, transparent 65%);
     transform: translateX(-100%);
@@ -100,7 +100,7 @@ html:is(.sleekfin-hero-boot-loading, .sleekfin-hero-loading) #indexPage #homeTab
 
 html:is(.sleekfin-header-boot-loading, .sleekfin-header-loading) .sleekfin-hero,
 html.sleekfin-header-mounted .sleekfin-hero {
-    margin-top: calc(-1 * var(--sleekfin-header-height));
+    padding-top: var(--sleekfin-header-height);
 }
 
 /* Modern reserves the measured AppBar height, which can exceed the configured header height. */
@@ -108,14 +108,13 @@ html:is(.sleekfin-hero-boot-loading, .sleekfin-hero-loading, .sleekfin-hero-moun
     height: 0 !important;
 }
 
-html:is(.sleekfin-header-boot-loading, .sleekfin-header-loading, .sleekfin-header-mounted) header.MuiAppBar-root ~ main .sleekfin-hero {
-    margin-top: 0;
-}
-
 @media (min-width: 768px) {
-    html:is(.sleekfin-hero-boot-loading, .sleekfin-hero-loading) #indexPage #homeTab.is-active > .sections::before,
+    html:is(.sleekfin-hero-boot-loading, .sleekfin-hero-loading) #indexPage #homeTab.is-active > .sections::before {
+        height: var(--sleekfin-hero-desktop-height, 66vh);
+    }
+
     .sleekfin-hero {
-        height: var(--sleekfin-hero-desktop-height, 85vh);
-        min-height: min(420px, var(--sleekfin-hero-desktop-height, 85vh));
+        min-height: var(--sleekfin-hero-desktop-height, 66vh);
+        padding-inline: var(--sleekfin-page-gutter);
     }
 }

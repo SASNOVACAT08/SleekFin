@@ -20,6 +20,13 @@ html.sleekfin-main-ui .cardPadder .cardImageIcon {
     color: var(--jf-palette-background-paper) !important;
 }
 
+@keyframes sleekfin-title-rise {
+    from {
+        opacity: 0;
+        transform: translateY(14px);
+    }
+}
+
 /* Zero specificity so a control's own transition list still wins. */
 :where(html.sleekfin-main-ui.layout-tv) :where(button, a, input, select, textarea, .focusable):where(:not(.card)) {
     transition: background-color 200ms ease, color 200ms ease, transform 200ms ease;

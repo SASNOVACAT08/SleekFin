@@ -97,7 +97,7 @@ function colorHex(value, fallback) {
   let candidate = String(value || '').trim();
   if (/^theme (accent|muted)$/i.test(candidate)) {
     const variable = candidate.toLowerCase() === 'theme accent' ? '--sleekfin-accent' : '--sleekfin-muted';
-    candidate = window.getComputedStyle(document.getElementById('sleekFinDetailsBuilder') || document.documentElement).getPropertyValue(variable).trim() || (variable === '--sleekfin-accent' ? '#dc2626' : '#969aa1');
+    candidate = window.getComputedStyle(document.getElementById('sleekFinDetailsBuilder') || document.documentElement).getPropertyValue(variable).trim() || (variable === '--sleekfin-accent' ? '#ffe299' : '#969aa1');
   }
   if (HEX_COLOR.test(candidate)) {
     let hex = candidate.slice(1);

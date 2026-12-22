@@ -1,6 +1,8 @@
 .sleekfin-header-theme [data-sleekfin-header-identity] {
-    color: #FFFFFF; /* Server name text color. Color used for the server name. */
+    color: #FFE299; /* Server name text color. Color used for the server name. */
     height: 36px; /* Logo height. Display height of the server logo. */
     gap: 10px; /* Logo/server name spacing. Space between the logo and server name. */
-    font: 600 14px/1 var(--sleekfin-font-family); /* Server name font. */
+    font: italic 900 20px/1 var(--sleekfin-font-family); /* Server name font. */
+    letter-spacing: -0.04em;
+    text-transform: uppercase;
 }

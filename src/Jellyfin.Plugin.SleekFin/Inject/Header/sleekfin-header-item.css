@@ -1,6 +1,6 @@
 .sleekfin-header-theme [data-sleekfin-header-item] {
     background: transparent; /* Item background color. Background color for inactive items. */
-    color: rgba(255, 255, 255, 0.7); /* Item text color. Text and icon color for inactive items. */
+    color: #FAF6FF; /* Item text color. Text and icon color for inactive items. */
     border-radius: 8px; /* Item corner radius. */
 }
 

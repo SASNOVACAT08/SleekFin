@@ -1,7 +1,7 @@
 import { Button, dom, Facts, h, item, useEffect, useRef, useState } from '../../shared/runtime.js';
 
 export function HeroSlide({ entry, active, settings }) {
-  const [backdropLoaded, setBackdropLoaded] = useState(false);
+  const [backdropState, setBackdropState] = useState('loading');
   const [logoFailed, setLogoFailed] = useState(false);
   const [logoLoaded, setLogoLoaded] = useState(false);
   const description = useRef(null);
@@ -23,14 +23,13 @@ export function HeroSlide({ entry, active, settings }) {
 
   return (
     <section class="sleekfin-hero-slide" data-active={active ? 'true' : 'false'}>
-      {backdropUrl && <img class="sleekfin-hero-backdrop" src={backdropUrl} data-loaded={backdropLoaded ? 'true' : 'false'} onLoad={() => setBackdropLoaded(true)} />}
+      {backdropUrl && backdropState !== 'failed' && <img class="sleekfin-hero-backdrop" src={backdropUrl} data-loaded={backdropState === 'loaded' ? 'true' : 'false'} onLoad={() => setBackdropState('loaded')} onError={() => setBackdropState('failed')} />}
       <div class="sleekfin-hero-vignette" />
-      <div class="sleekfin-hero-seam" />
       <div class="sleekfin-hero-content">
         <div class="sleekfin-hero-stack">
           <div class="sleekfin-hero-title-box">
             {showLogo && <img class="sleekfin-hero-title-logo" src={logoUrl} data-loaded={logoLoaded ? 'true' : 'false'} onLoad={() => setLogoLoaded(true)} onError={() => setLogoFailed(true)} />}
-            {showText && <span class="sleekfin-hero-title">{displayItem.Name || ''}</span>}
+            {showText && <span class="sleekfin-hero-title" data-long-word={/\S{8}/.test(displayItem.Name || '') ? 'true' : undefined}>{displayItem.Name || ''}</span>}
           </div>
           <div class="sleekfin-hero-facts">
             <Facts values={facts} />

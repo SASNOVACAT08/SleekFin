@@ -9,7 +9,7 @@ html.sleekfin-header-mounted [data-sleekfin-header-proxy] button,
     box-shadow: none;
     display: inline-flex;
     flex: 0 0 auto;
-    font: 500 13px/1 var(--sleekfin-font-family);
+    font: 600 14px/1 var(--sleekfin-font-family);
     gap: 6px;
     margin: 0;
     min-height: 0;
@@ -246,7 +246,7 @@ html.sleekfin-header-mounted [data-sleekfin-header-link] {
     border: 0 !important;
     box-shadow: none !important;
     display: inline-flex !important;
-    font: 500 13px/1 var(--sleekfin-font-family) !important;
+    font: 600 14px/1 var(--sleekfin-font-family) !important;
     gap: 6px !important;
     height: var(--sleekfin-header-item-height) !important;
     letter-spacing: 0 !important;

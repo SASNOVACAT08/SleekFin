@@ -1,4 +1,4 @@
-import { h, useEffect, useRef, useState } from '../../shared/runtime.js';
+import { Fragment, h, useEffect, useRef, useState } from '../../shared/runtime.js';
 import { HeroSlide } from './HeroSlide.jsx';
 
 function DeferredSlide({ entry, active, settings, onReady }) {
@@ -124,7 +124,21 @@ export function Hero({ entries, root, settings }) {
       : <HeroSlide key={key} entry={entry} active={active} settings={settings} />;
   }
 
-  if (settings.slidesShown !== -1 || entries.length <= 3) return entries.map(renderSlide);
-  const indexes = [(activeIndex + entries.length - 1) % entries.length, activeIndex, (activeIndex + 1) % entries.length];
-  return indexes.map((index) => renderSlide(entries[index], index));
+  const count = entries.length;
+  const slides = settings.slidesShown === -1 && count > 3
+    ? [(activeIndex + count - 1) % count, activeIndex, (activeIndex + 1) % count].map((index) => renderSlide(entries[index], index))
+    : entries.map(renderSlide);
+
+  return (
+    <Fragment>
+      {slides}
+      {count > 0 && (
+        <div class="sleekfin-hero-position">
+          <strong key={activeIndex} data-large-index={activeIndex >= 99 ? 'true' : undefined}>{String(activeIndex + 1).padStart(2, '0')}</strong>
+          <span class="sleekfin-hero-track"><span style={{ transform: `scaleX(${Math.max(3 / 46, (activeIndex + 1) / count)})` }} /></span>
+          {String(count).padStart(2, '0')}
+        </div>
+      )}
+    </Fragment>
+  );
 }

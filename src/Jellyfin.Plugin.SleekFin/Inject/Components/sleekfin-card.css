@@ -84,8 +84,9 @@ html.sleekfin-main-ui .card[data-type] button.cardOverlayButton:not(.cardOverlay
 
 /* Jellyfin centres both Play buttons with negative margins derived from their size. */
 html.sleekfin-main-ui .card[data-type]:not(.sleekfin-details-season-card) :is(.cardOverlayContainer > button.cardOverlayFab-primary, button.cardOverlayButton-centered) {
+    background: var(--sleekfin-stub) !important;
     border-radius: var(--sleekfin-card-play-radius) !important;
-    color: var(--sleekfin-text);
+    color: #05070a;
     height: 52px;
     margin: -26px 0 0 -26px;
     width: 52px;
@@ -194,7 +195,7 @@ html.sleekfin-main-ui .card[data-type] :is(.cardTextCentered, .cardTextCentered 
 
 html.sleekfin-main-ui .card[data-type] :is(.countIndicator, .playedIndicator, .mediaSourceIndicator, .videoIndicator),
 .sleekfin-details-playlist-items :is(.playedIndicator, .mediaSourceIndicator) {
-    background: rgba(16, 17, 19, 0.86) !important;
+    background: rgba(8, 28, 26, 0.92) !important;
     border: var(--sleekfin-glass-border);
     border-radius: var(--sleekfin-card-button-radius);
     box-shadow: var(--sleekfin-glass-shadow);

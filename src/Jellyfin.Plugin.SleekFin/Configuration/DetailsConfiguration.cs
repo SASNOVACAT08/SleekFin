@@ -85,8 +85,8 @@ internal static class DetailsConfiguration
     public const string DefaultButtonContent = "Default";
     public const string DefaultButtonCornerStyle = "Pill";
     public const string DefaultIconButtonCornerStyle = "Circle";
-    public const string DefaultPrimaryButtonBackgroundColor = "#F1F2F4";
-    public const string DefaultPrimaryButtonTextColor = "#05070A";
+    public const string DefaultPrimaryButtonBackgroundColor = "#FFE299";
+    public const string DefaultPrimaryButtonTextColor = "#081C1A";
     public const int DefaultPrimaryButtonOpacity = 100;
     public const string DefaultSecondaryButtonBackgroundColor = "#161618";
     public const string DefaultSecondaryButtonTextColor = "#F1F2F4";

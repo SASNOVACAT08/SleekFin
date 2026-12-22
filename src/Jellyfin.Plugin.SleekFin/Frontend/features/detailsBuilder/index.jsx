@@ -168,7 +168,7 @@ function mount(root, { onSharedChange } = {}) {
     load(configuration) {
       drag.cancel();
       values = readConfiguration(configuration);
-      root.style.setProperty('--sleekfin-accent', configuration.AccentColor || '#dc2626');
+      root.style.setProperty('--sleekfin-accent', configuration.AccentColor || '#ffe299');
       unavailablePlaced.clear();
       renderFields();
       updatePreview();

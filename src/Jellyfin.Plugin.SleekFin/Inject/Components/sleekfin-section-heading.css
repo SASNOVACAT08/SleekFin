@@ -20,8 +20,10 @@
 }
 
 .sleekfin-section-title {
-    color: var(--sleekfin-text);
-    font: 600 20px/28px var(--sleekfin-font-family);
+    color: var(--sleekfin-accent);
+    font: italic 900 20px/28px var(--sleekfin-font-family);
+    letter-spacing: -0.055em;
+    text-transform: uppercase;
     margin: 0;
     overflow: hidden;
     text-overflow: ellipsis;
@@ -40,8 +42,8 @@
 
 @media (min-width: 768px) {
     .sleekfin-section-title {
-        font-size: 24px;
-        line-height: 32px;
+        font-size: 30px;
+        line-height: 38px;
     }
 
     .sleekfin-section-subtitle {

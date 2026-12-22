@@ -11,13 +11,13 @@ internal static class HeaderConfiguration
     public const string DefaultBarPosition = "Right";
     public const int DefaultHeight = 80;
     public const int DefaultLogoHeight = 36;
-    public const string DefaultServerNameColor = "#FFFFFF";
+    public const string DefaultServerNameColor = "#FFE299";
     public const int DefaultBrandSpacing = 10;
     public const int DefaultItemSpacing = 2;
     public const int DefaultItemHeight = 32;
     public const int DefaultBarPadding = 4;
     public const string DefaultItemBackgroundColor = "transparent";
-    public const string DefaultItemTextColor = "rgba(255, 255, 255, 0.7)";
+    public const string DefaultItemTextColor = "#FAF6FF";
     public const string DefaultActiveItemBackgroundColor = "rgba(255, 255, 255, 0.12)";
     public const string DefaultActiveItemTextColor = "#FFFFFF";
     public const int DefaultHoverOpacity = 100;
