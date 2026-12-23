@@ -1,14 +1,14 @@
 {
   "category": "General",
-  "changelog": "Loaded the original backdrop on TV detail pages to skip Jellyfin's first-time image resize and reuse the home hero's cached image",
+  "changelog": "Restyled SleekFin with a pine and vanilla cinema ticket layout and lightweight TV animations",
   "description": "The ultimate Jellyfin Web revamp, with new elements, styles, plus compatible with the most popular plugins.",
   "guid": "da36c4ef-1d10-4169-8a68-26b194d5301a",
   "name": "SleekFin",
   "overview": "The ultimate Jellyfin Web revamp, with new elements, styles, plus compatible with the most popular plugins.",
   "owner": "SASNOVACAT08",
   "targetAbi": "12.0.0.0",
-  "timestamp": "2026-11-27T14:01:03.0000000Z",
-  "version": "1.8.6.6",
+  "timestamp": "2026-12-23T11:47:23.0000000Z",
+  "version": "1.9.0.0",
   "status": "Active",
   "autoUpdate": true,
   "assemblies": [

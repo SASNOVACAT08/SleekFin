@@ -10,6 +10,15 @@
     "repositoryUrl": "https://github.com/SASNOVACAT08/SleekFin",
     "versions": [
       {
+        "version": "1.9.0.0",
+        "changelog": "Restyled SleekFin with a pine and vanilla cinema ticket layout and lightweight TV animations",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/SASNOVACAT08/SleekFin/releases/download/1.9.0.0/Jellyfin.Plugin.SleekFin_12.0.0.zip",
+        "checksum": "2AA9F8848F49D213D56CEC3B16F9C3C0",
+        "timestamp": "2026-12-23T11:47:23.0000000Z",
+        "dependencies": []
+      },
+      {
         "version": "1.8.6.6",
         "changelog": "Loaded the original backdrop on TV detail pages to skip Jellyfin's first-time image resize and reuse the home hero's cached image",
         "targetAbi": "12.0.0.0",
